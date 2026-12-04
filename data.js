@@ -4,7 +4,7 @@
   To add a Pimsleur lesson, append an object to NOTES.lessons (newest last).
 */
 window.NOTES = {
-  updated: "2026-11-27",
+  updated: "2026-12-04",
 
   hiragana: [
     ["vowel", [["あ","a","ah"],["い","i","ee"],["う","u","oo"],["え","e","eh"],["お","o","oh"]]],
@@ -375,6 +375,14 @@ window.NOTES = {
           { mark: "〜たく", ro: "-taku", label: "don’t want to", ex: [["たべ", "たく", "ありません", "tabetaku arimasen", "I don’t want to eat"], ["のみ", "たく", "ありません", "nomitaku arimasen", "I don’t want to drink"]] }
         ],
         foot: "Same change for ほしい (hoshii, want a thing): ほしくありません (hoshiku arimasen) = I don’t want it." },
+      { lesson: 14, title: "あります (arimasu): there is, do you have?", jp: "あります", keys: "arimasu arimasen arimasu ka there is there isn't have do you have exist shop restaurant",
+        lead: "For things: there is, or I have. Add か (ka) to ask, swap to ません (masen) to say no.",
+        cols: [
+          { mark: "あります", ro: "arimasu", label: "there is", ex: [["たくさん", "あります", "", "takusan arimasu", "There are lots"], ["げんきんが", "あります", "", "genkin ga arimasu", "I have cash"]] },
+          { mark: "ありますか", ro: "arimasu ka", label: "is there?", ex: [["ビールは", "ありますか", "", "bīru wa arimasu ka?", "Do you have beer?"], ["トイレは", "ありますか", "", "toire wa arimasu ka?", "Is there a toilet?"]] },
+          { mark: "ありません", ro: "arimasen", label: "there isn’t", ex: [["すみません、", "ありません", "", "sumimasen, arimasen", "Sorry, we don’t have any"], ["げんきんが", "ありません", "", "genkin ga arimasen", "I don’t have cash"]] }
+        ],
+        foot: "Only for things. For people and animals Japanese uses another verb, います (imasu). The same ありません ends たくありません (taku arimasen, I don’t want to)." },
       { from: "Lesson 5", title: "〜ません and 〜ませんか (-masen, -masen ka)", jp: "ません・ませんか", keys: "masen masen ka negative not invitation won't you would you like past mashita",
         lead: "Swap ます (masu) for ません (masen) to say no. Add か (ka) to invite.",
         cols: [
@@ -414,13 +422,20 @@ window.NOTES = {
             { mark: "4·7·9", ro: "ji", label: "special", ex: [["よ", "じ", "", "yo ji", "4 o’clock (not yon)"], ["しち", "じ", "", "shichi ji", "7 o’clock (not nana)"], ["く", "じ", "", "ku ji", "9 o’clock (not kyū)"]] }
           ],
           foot: "To ask: なんじですか (nan ji desu ka) = what time is it? · なんじに (nan ji ni) = at what time? Answer: くじに (ku ji ni) = at 9." },
+      { lesson: 14, title: "Number + ばん (ban): number fifteen, track 2", jp: "〜ばん", keys: "ban bansen number track platform ichiban best which number nanban station train seat",
+        lead: "Add ばん (ban) to a number for its place in a series. Add せん (sen) on top for a train track.",
+        cols: [
+          { mark: "番", ro: "ban", label: "number…", ex: [["いち", "ばん", "", "ichiban", "Number 1 / the best"], ["じゅうご", "ばん", "", "jū go ban", "Number 15"], ["なん", "ばん", "ですか", "nan ban desu ka?", "What number?"]] },
+          { mark: "番線", ro: "bansen", label: "track", ex: [["に", "ばんせん", "", "ni bansen", "Track 2"], ["なん", "ばんせん", "ですか", "nan bansen desu ka?", "Which track?"]] }
+        ],
+        foot: "Station boards write it 2番線 (ni bansen). Not the same ばん as 晩 (ban, evening) in こんばんは (konbanwa)." },
       { from: "Phrases", title: "Hundreds and thousands: sound changes", jp: "びゃく・ぜん", keys: "numbers price hyaku byaku pyaku sen zen man hundred thousand yen",
         lead: "For prices: 3, 6 and 8 change the sound of ひゃく (hyaku, 100) and せん (sen, 1,000).",
         cols: [
           { mark: "百", ro: "hyaku", label: "100s", ex: [["さん", "びゃく", "", "sanbyaku", "300"], ["ろっ", "ぴゃく", "", "roppyaku", "600"], ["はっ", "ぴゃく", "", "happyaku", "800"]] },
           { mark: "千", ro: "sen", label: "1,000s", ex: [["さん", "ぜん", "", "sanzen", "3,000"], ["はっ", "せん", "", "hassen", "8,000"], ["いち", "まん", "", "ichi man", "10,000"]] }
         ],
-        foot: "Only 3 and 8 change: にせん (ni sen), よんせん (yon sen), ごせん (go sen), ろくせん (roku sen), ななせん (nana sen) stay regular. Japanese counts in blocks of 10,000 (まん, man): 20,000 yen = にまんえん (ni man en)." }
+        foot: "Only 3 and 8 change: にせん (ni sen), よんせん (yon sen), ごせん (go sen), ろくせん (roku sen), ななせん (nana sen), きゅうせん (kyū sen) stay regular. Japanese counts in blocks of 10,000 (まん, man): 20,000 yen = にまんえん (ni man en)." }
     ]}
   ],
 
@@ -755,6 +770,20 @@ window.NOTES = {
           ["B", "ええ、だいじょうぶです。じゃあ、あしたのよるしちじに。たのしみです。", "ee, daijōbu desu. jā, ashita no yoru shichi ji ni. tanoshimi desu", "Yes, that’s fine. Then tomorrow night at seven. I’m looking forward to it."],
           ["A", "わたしもたのしみです。じゃあ、またあした。", "watashi mo tanoshimi desu. jā, mata ashita", "I’m looking forward to it too. See you tomorrow, then."]
         ]}
+      ]
+    },
+    { number: 14, jp: "第14課",
+      words: [
+        ["きゅうせん", "Pimsleur shows: 九千. For thousands, 9 is きゅう (kyū), not く (ku) as for the hour: くじ (ku ji) = 9 o’clock", "kyū sen", "9,000", "kyoo sen"],
+        ["じゅうはち", "Pimsleur shows: 十八. 10 + 8", "jū hachi", "18", "joo hah-chee"],
+        ["じゅうごばん", "Pimsleur shows: 十五番. Number + ばん (ban) = number…", "jū go ban", "Number fifteen.", "joo goh bahn"],
+        ["はっせん", "Pimsleur shows: 八千. Sound change: はち (hachi) + せん (sen) becomes はっせん (hassen). The small っ doubles the s", "hassen", "8,000", "hahs-sen"],
+        ["じゅうきゅう", "Pimsleur shows: 十九. You may also hear じゅうく (jū ku)", "jū kyū", "19", "joo kyoo"],
+        ["ばん", "Pimsleur shows: 番. A number in a series: seat, bus, train track, your turn in a queue. いちばん (ichiban) = number one, the best. Not the same ばん as 晩 (ban, evening) in こんばんは (konbanwa)", "ban", "Number (in a series).", "bahn"],
+        ["あります", "For things, not people or animals. Also means “I have”: げんきんがあります (genkin ga arimasu) = I have cash", "arimasu", "There is / I have.", "ah-ree-mahss"],
+        ["ありますか", "The question you’ll use most in shops and restaurants: ビールはありますか (bīru wa arimasu ka?) = do you have beer?", "arimasu ka?", "Is there…? / Do you have…?", "ah-ree-mahss kah?"],
+        ["ありません", "What you’ll hear when they’re out of it: すみません、ありません (sumimasen, arimasen) = sorry, we don’t have any", "arimasen", "There isn’t / we don’t have.", "ah-ree-mah-sen"],
+        ["たくさん", "たくさんあります (takusan arimasu) = there are lots. Also たくさんたべます (takusan tabemasu) = I eat a lot", "takusan", "Many / a lot (of).", "tah-koo-sahn"]
       ]
     }
   ]
