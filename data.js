@@ -84,7 +84,8 @@ window.NOTES = {
       ["フランスのかたですか。", "フランス (furansu) is katakana", "furansu no kata desu ka?", "Are you French?", "foo-rahn-soo no kah-tah dess kah?"],
       ["フランスじん", "Kanji form: フランス人", "furansujin", "French person", "foo-rahn-soo-jeen"],
       ["いいえ、フランスじんです。", "Kanji form: いいえ、フランス人です。", "iie, furansujin desu", "No, I’m French. (answer to “Are you American?”)", "ee-eh, foo-rahn-soo-jeen dess"],
-      ["フランスからきました。", "Kanji form: フランスから来ました。", "furansu kara kimashita", "I’m from France. (lit. I came from France)", "foo-rahn-soo kah-rah kee-mahsh-tah"]
+      ["フランスからきました。", "Kanji form: フランスから来ました。", "furansu kara kimashita", "I’m from France. (lit. I came from France)", "foo-rahn-soo kah-rah kee-mahsh-tah"],
+      ["にほんご、はじめたばかりです。", "Kanji form: 日本語、始めたばかりです。 はじめた (hajimeta) = started, ばかり (bakari) = just now. Perfect reply to にほんごがじょうずですね (nihongo ga jōzu desu ne, your Japanese is good)", "nihongo, hajimeta bakari desu", "I’ve just started learning Japanese.", "nee-hon-go, hah-jee-meh-tah bah-kah-ree dess"]
     ]},
     { title: "Essentials: everyday", jp: "基本", items: [
       ["はい", "", "hai", "Yes.", "hi"],
