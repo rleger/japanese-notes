@@ -784,6 +784,20 @@ window.NOTES = {
         ["ありますか", "The question you’ll use most in shops and restaurants: ビールはありますか (bīru wa arimasu ka?) = do you have beer?", "arimasu ka?", "Is there…? / Do you have…?", "ah-ree-mahss kah?"],
         ["ありません", "What you’ll hear when they’re out of it: すみません、ありません (sumimasen, arimasen) = sorry, we don’t have any", "arimasen", "There isn’t / we don’t have.", "ah-ree-mah-sen"],
         ["たくさん", "たくさんあります (takusan arimasu) = there are lots. Also たくさんたべます (takusan tabemasu) = I eat a lot", "takusan", "Many / a lot (of).", "tah-koo-sahn"]
+      ],
+      sentences: [
+        ["げんきんをもっていますか。", "Pimsleur shows: 現金を持っていますか。 もっています (motte imasu) = I have it (on me). げんきんがありますか (genkin ga arimasu ka?) asks nearly the same", "genkin o motte imasu ka?", "Do you have cash?", "ghen-keen oh moht-teh ee-mahss kah?"],
+        ["じゃあ、あとごせんえんかしましょうか。", "あと (ato) = more, in addition. かします (kashimasu) = lend. 〜ましょうか (-mashō ka) = shall I…? A polite offer", "jā, ato go sen en kashimashō ka?", "Then shall I lend you another 5,000 yen?", "jah, ah-toh goh sen en kah-shee-mah-shoh kah?"]
+      ],
+      dialogues: [
+        { title: "Speak Easy · shopping for local goods", note: "Pimsleur dialogue, lesson 14. ごとうちグッズ (gotōchi guzzu, ご当地グッズ) = goods you can only buy in that region: local snacks, keychains, mascot items. すみません (sumimasen) here means “that’s kind of you”, not “sorry”.", lines: [
+          ["A", "メアリーさん、なにかかいますか。", "Mearī san, nanika kaimasu ka?", "Mary, are you going to buy something?"],
+          ["B", "ごとうちグッズをかいます。", "gotōchi guzzu o kaimasu", "I’m going to buy some local goods."],
+          ["A", "げんきんをもっていますか。", "genkin o motte imasu ka?", "Do you have cash?"],
+          ["B", "ええ、ごせんえんもっています。", "ee, go sen en motte imasu", "Yes, I have 5,000 yen."],
+          ["A", "じゃあ、あとごせんえんかしましょうか。", "jā, ato go sen en kashimashō ka?", "Then shall I lend you another 5,000 yen?"],
+          ["B", "すみません、でもだいじょうぶです。クレジットカードをもっています。", "sumimasen, demo daijōbu desu. kurejitto kādo o motte imasu", "That’s kind of you, but I’m fine. I have a credit card."]
+        ]}
       ]
     }
   ]
