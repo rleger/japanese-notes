@@ -4,7 +4,7 @@
   To add a Pimsleur lesson, append an object to NOTES.lessons (newest last).
 */
 window.NOTES = {
-  updated: "2026-12-04",
+  updated: "2026-12-26",
 
   hiragana: [
     ["vowel", [["あ","a","ah"],["い","i","ee"],["う","u","oo"],["え","e","eh"],["お","o","oh"]]],
@@ -333,11 +333,12 @@ window.NOTES = {
           { mark: "の", ro: "no", label: "’s / of", ex: [["ホテル", "の", "レストラン", "hoteru no resutoran", "the hotel’s restaurant"], ["わたし", "の", "おきにいり", "watashi no okiniiri", "my favorite"], ["アメリカ", "の", "かた", "amerika no kata", "a person from America"]] }
         ],
         foot: "Read it backwards in English: A の B (A no B) = B of A." },
-      { from: "Lesson 5", title: "で (de): where it happens", jp: "で", keys: "de place location at in language by means",
-        lead: "After a place: where the action happens. After a language or a way of paying: “in, by”.",
+      { from: "Lesson 5", title: "で (de): where it happens", jp: "で", keys: "de place location at in language by means because of reason allergy",
+        lead: "After a place: where the action happens. After a language or a way of paying: “in, by”. After a cause: “because of”.",
         cols: [
           { mark: "で", ro: "de", label: "at (a place)", ex: [["ホテルのレストラン", "で", "たべます", "hoteru no resutoran de tabemasu", "I’ll eat at the hotel restaurant"], ["どこ", "で", "たべますか", "doko de tabemasu ka?", "Where shall we eat?"]] },
-          { mark: "で", ro: "de", label: "in, by (how)", ex: [["えいご", "で", "はなしてくれませんか", "eigo de hanashite kuremasen ka?", "Could you speak in English?"], ["げんきん", "で", "", "genkin de", "in cash"], ["カード", "で", "いいですか", "kādo de ii desu ka?", "Is a card OK?"]] }
+          { mark: "で", ro: "de", label: "in, by (how)", ex: [["えいご", "で", "はなしてくれませんか", "eigo de hanashite kuremasen ka?", "Could you speak in English?"], ["げんきん", "で", "", "genkin de", "in cash"], ["カード", "で", "いいですか", "kādo de ii desu ka?", "Is a card OK?"]] },
+          { mark: "で", ro: "de", label: "because of", ex: [["アレルギー", "で", "たべられません", "arerugī de taberaremasen", "I can’t eat it because of an allergy"]] }
         ],
         foot: "No action, no で (de): レストランはどこですか (resutoran wa doko desu ka) only asks where it is." },
       { lesson: 9, title: "に (ni): at a time", jp: "に", keys: "ni at time hour when nanji ni",
@@ -384,6 +385,14 @@ window.NOTES = {
           { mark: "ありません", ro: "arimasen", label: "there isn’t", ex: [["すみません、", "ありません", "", "sumimasen, arimasen", "Sorry, we don’t have any"], ["げんきんが", "ありません", "", "genkin ga arimasen", "I don’t have cash"]] }
         ],
         foot: "Only for things. For people and animals Japanese uses another verb, います (imasu). The same ありません ends たくありません (taku arimasen, I don’t want to)." },
+      { lesson: 15, title: "かえます (kaemasu), たべられます (taberaremasu): I can…", jp: "えます・られます", keys: "can can't cannot able potential kaemasu kaemasen taberaremasu taberaremasen nomemasu ikemasu buy eat allergy",
+        lead: "To say you can, change the sound just before ます (masu). For “can’t”, swap ます (masu) for ません (masen) as usual.",
+        cols: [
+          { mark: "i → e", ro: "", label: "most verbs", ex: [["か", "え", "ます", "kaemasu", "I can buy (from kaimasu)"], ["の", "め", "ます", "nomemasu", "I can drink (from nomimasu)"], ["い", "け", "ます", "ikemasu", "I can go (from ikimasu)"]] },
+          { mark: "＋られ", ro: "+rare", label: "tabemasu type", ex: [["たべ", "られ", "ます", "taberaremasu", "I can eat"]] },
+          { mark: "〜ません", ro: "-masen", label: "I can’t", ex: [["かえ", "ません", "", "kaemasen", "I can’t buy"], ["たべられ", "ません", "", "taberaremasen", "I can’t eat"]] }
+        ],
+        foot: "One sound apart: かいます (kaimasu) = I buy, かえます (kaemasu) = I can buy. わかります (wakarimasu) needs no change: it already covers “I can understand”." },
       { from: "Lesson 5", title: "〜ません and 〜ませんか (-masen, -masen ka)", jp: "ません・ませんか", keys: "masen masen ka negative not invitation won't you would you like past mashita",
         lead: "Swap ます (masu) for ません (masen) to say no. Add か (ka) to invite.",
         cols: [
@@ -799,6 +808,26 @@ window.NOTES = {
           ["A", "じゃあ、あとごせんえんかしましょうか。", "jā, ato go sen en kashimashō ka?", "Then shall I lend you another 5,000 yen?"],
           ["B", "すみません、でもだいじょうぶです。クレジットカードをもっています。", "sumimasen, demo daijōbu desu. kurejitto kādo o motte imasu", "That’s kind of you, but I’m fine. I have a credit card."]
         ]}
+      ]
+    },
+    { number: 15, jp: "第15課",
+      words: [
+        ["わたしに", "Pimsleur shows: 私に. に (ni) after a person = to, for", "watashi ni", "For me.", "wah-tah-shee nee"],
+        ["アレルギー", "Katakana (from German “Allergie”), so the g is hard, as in “get”. Restaurants may ask: アレルギーはありますか (arerugī wa arimasu ka?) = do you have any allergies?", "arerugī", "Allergy.", "ah-reh-roo-ghee"],
+        ["かえます", "Pimsleur shows: 買えます. One sound away from かいます (kaimasu) = I buy", "kaemasu", "I can buy.", "kah-eh-mahss"],
+        ["たべられません", "Pimsleur shows: 食べられません. Can’t, not won’t: たべません (tabemasen) = I don’t eat", "taberaremasen", "I can’t eat.", "tah-beh-rah-reh-mah-sen"],
+        ["かえません", "Pimsleur shows: 買えません. The opposite of かえます (kaemasu)", "kaemasen", "I can’t buy.", "kah-eh-mah-sen"],
+        ["アレルギーで", "で (de) here gives the reason: because of", "arerugī de", "Because of an allergy.", "ah-reh-roo-ghee deh"],
+        ["ぜんぜん", "Pimsleur shows: 全然. Goes with a negative verb: ぜんぜんわかりません (zenzen wakarimasen) = I don’t understand at all", "zenzen", "(Not) at all.", "zen-zen"],
+        ["あります", "Same word as in lesson 14. Japanese makes no difference between “there is” and “there are”", "arimasu", "There are.", "ah-ree-mahss"],
+        ["すし", "Pimsleur shows: 寿司. Often おすし (osushi), more polite", "sushi", "Sushi.", "soo-shee"],
+        ["じゅうなな", "Pimsleur shows: 十七. 10 + 7. You may also hear じゅうしち (jū shichi)", "jū nana", "17", "joo nah-nah"],
+        ["たべられます", "Pimsleur shows: 食べられます. Add か (ka) to ask: たべられますか (taberaremasu ka?) = can you eat it?", "taberaremasu", "I can eat.", "tah-beh-rah-reh-mahss"]
+      ],
+      sentences: [
+        ["アレルギーでたべられません。", "Built from this lesson’s words, not a Pimsleur card. Point at the dish or name the food first", "arerugī de taberaremasen", "I can’t eat it because of an allergy.", "ah-reh-roo-ghee deh tah-beh-rah-reh-mah-sen"],
+        ["すしはぜんぜんたべられません。", "Built from this lesson’s words, not a Pimsleur card. Swap すし (sushi) for any food", "sushi wa zenzen taberaremasen", "I can’t eat sushi at all.", "soo-shee wah zen-zen tah-beh-rah-reh-mah-sen"],
+        ["ここでかえますか。", "Built from this lesson’s words, not a Pimsleur card. For tickets, stamps, a transit card…", "koko de kaemasu ka?", "Can I buy it here?", "koh-koh deh kah-eh-mahss kah?"]
       ]
     }
   ]
