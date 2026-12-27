@@ -4,7 +4,7 @@
   To add a Pimsleur lesson, append an object to NOTES.lessons (newest last).
 */
 window.NOTES = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
 
   hiragana: [
     ["vowel", [["あ","a","ah"],["い","i","ee"],["う","u","oo"],["え","e","eh"],["お","o","oh"]]],
@@ -243,6 +243,7 @@ window.NOTES = {
       ["なにたべる？", "Kanji: 何食べる？ Casual: なにをたべますか (nani o tabemasu ka)", "nani taberu?", "What do you want to eat? (casual)", "nah-nee tah-beh-roo?"],
       ["なにのむ？", "Kanji: 何飲む？ Casual: のむ (nomu) = のみます (nomimasu)", "nani nomu?", "What will you drink? (casual)", "nah-nee noh-moo?"],
       ["おちゃかジュース、おねがいします。", "Kanji: お茶かジュース、お願いします。 か (ka) = or · おちゃ (ocha) = green tea · ジュース (jūsu) = juice", "ocha ka jūsu, onegai shimasu", "Tea or juice, please.", "oh-chah kah joo-soo, oh-neh-guy shee-mahss"],
+      ["りょくちゃ", "Kanji: 緑茶 (literally “green tea”), the word on bottles and menus. In conversation people mostly say おちゃ (ocha). To order: りょくちゃをください (ryokucha o kudasai)", "ryokucha", "Green tea.", "ryoh-koo-chah"],
       ["ビール、ふたつおねがいします。", "Kanji: ビール、二つお願いします。 ふたつ (futatsu) = two (things)", "bīru, futatsu onegai shimasu", "Two beers, please.", "bee-roo, foo-tah-tsoo oh-neh-guy shee-mahss"],
       ["ノンアルがほしいです。", "ノンアル (non’aru) is short for ノンアルコール (non’arukōru), alcohol-free. Alcohol-free beer: ノンアルビール (non’aru bīru)", "non’aru ga hoshii desu", "I’d like something without alcohol.", "nohn-ah-roo gah hoh-shee dess"],
       ["ダイエットちゅうです。", "Kanji: ダイエット中です。 ちゅう (chū, 中) = in the middle of", "daietto chū desu", "I’m on a diet.", "dye-et-toh choo dess"],
