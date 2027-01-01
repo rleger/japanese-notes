@@ -4,7 +4,7 @@
   To add a Pimsleur lesson, append an object to NOTES.lessons (newest last).
 */
 window.NOTES = {
-  updated: "2026-12-27",
+  updated: "2027-01-02",
 
   hiragana: [
     ["vowel", [["あ","a","ah"],["い","i","ee"],["う","u","oo"],["え","e","eh"],["お","o","oh"]]],
@@ -162,13 +162,28 @@ window.NOTES = {
     { title: "Survival: restaurant", short: "Restaurant", jp: "レストラン", src: "survival", items: [
       ["なんめいさまですか。", "Kanji form: 何名様ですか。 What the staff asks at the door", "nanmei-sama desu ka?", "How many people? (staff)", "nahn-may-sah-mah dess kah?"],
       ["ふたりです。", "Kanji form: 二人です。 ひとり (hitori) = one person", "futari desu", "Two people.", "foo-tah-ree dess"],
+      ["ふたり、おねがいします。", "Kanji form: 二人、お願いします。 Said at the door", "futari, onegai shimasu", "Two people, please.", "foo-tah-ree, oh-neh-guy shee-mahss"],
+      ["ふたりですが、せきはありますか。", "Kanji form: 二人ですが、席はありますか。 せき (seki) = seat, table · が (ga) here = a soft “and / but”", "futari desu ga, seki wa arimasu ka?", "There are two of us, do you have a table?", "foo-tah-ree dess gah, seh-kee wah ah-ree-mahss kah?"],
       ["メニューをおねがいします。", "メニュー (menyū) is katakana", "menyū o onegai shimasu", "The menu, please.", "meh-nyoo oh oh-neh-guy shee-mahss"],
       ["これをください。", "Point at the menu. ください (kudasai) = please give me", "kore o kudasai", "This one, please.", "koh-reh oh koo-dah-sye"],
+      ["これをふたつください。", "Kanji form: これを二つください。 Point at the menu. ふたつ (futatsu) = two (things)", "kore o futatsu kudasai", "Two of these, please.", "koh-reh oh foo-tah-tsoo koo-dah-sye"],
       ["おすすめはなんですか。", "Kanji form: おすすめは何ですか。", "osusume wa nan desu ka?", "What do you recommend?", "oh-soo-soo-meh wah nahn dess kah?"],
       ["おみずをください。", "Kanji form: お水をください。", "omizu o kudasai", "Water, please.", "oh-mee-zoo oh koo-dah-sye"],
       ["〜はたべられません。", "Kanji form: 〜は食べられません。 Example: にくはたべられません (niku wa taberaremasen). I can’t eat meat.", "~ wa taberaremasen", "I can’t eat ~.", "… wah tah-beh-rah-reh-mah-sen"],
-      ["おかいけいをおねがいします。", "Kanji form: お会計をお願いします。", "okaikei o onegai shimasu", "The bill, please.", "oh-kye-kay oh oh-neh-guy shee-mahss"],
-      ["カードでいいですか。", "カード (kādo) is katakana", "kādo de ii desu ka?", "Can I pay by card?", "kah-doh deh ee-ee dess kah?"]
+      ["おかいけいをおねがいします。", "Kanji form: お会計をお願いします。 Often said without を (o): おかいけいおねがいします (okaikei onegai shimasu)", "okaikei o onegai shimasu", "The bill, please.", "oh-kye-kay oh oh-neh-guy shee-mahss"],
+      ["カードでいいですか。", "カード (kādo) is katakana", "kādo de ii desu ka?", "Can I pay by card?", "kah-doh deh ee-ee dess kah?"],
+      ["カードで。", "カード (kādo) is katakana. で (de) = by, with", "kādo de", "By card.", "kah-doh deh"],
+      ["げんきんで。", "Kanji form: 現金で。 げんきん (genkin) = cash", "genkin de", "In cash.", "ghen-keen deh"]
+    ]},
+    { title: "Survival: booking a table", short: "Booking", jp: "予約", src: "survival", items: [
+      ["こんや、ふたりでよやくできますか。", "Kanji form: 今夜、二人で予約できますか。 On the phone. こんや (kon’ya) = tonight · よやく (yoyaku) = booking · できますか (dekimasu ka) = is it possible?", "kon’ya, futari de yoyaku dekimasu ka?", "Can I book for two tonight?", "kohn-yah, foo-tah-ree deh yoh-yah-koo deh-kee-mahss kah?"],
+      ["こんやしちじに、ふたりでよやくできますか。", "Kanji form: 今夜七時に、二人で予約できますか。 Change the hour: ろくじ (roku ji) = 6, はちじ (hachi ji) = 8, くじ (ku ji) = 9", "kon’ya shichi ji ni, futari de yoyaku dekimasu ka?", "Can I book for two tonight at 7?", "kohn-yah shee-chee jee nee, foo-tah-ree deh yoh-yah-koo deh-kee-mahss kah?"],
+      ["こんやしちじはんに、ふたりでよやくできますか。", "Kanji form: 今夜七時半に、二人で予約できますか。 はん (han) = half past", "kon’ya shichi ji han ni, futari de yoyaku dekimasu ka?", "Can I book for two tonight at 7:30?", "kohn-yah shee-chee jee hahn nee, foo-tah-ree deh yoh-yah-koo deh-kee-mahss kah?"],
+      ["はちじに、ふたりでよやくしています。", "Kanji form: 八時に、二人で予約しています。 When you arrive. Does not say morning or evening", "hachi ji ni, futari de yoyaku shite imasu", "We have a reservation for two at 8.", "hah-chee jee nee, foo-tah-ree deh yoh-yah-koo shteh ee-mahss"]
+    ]},
+    { title: "Survival: saying thank you", short: "Thank you", jp: "お礼", src: "survival", items: [
+      ["とてもおいしかったです。", "Kanji form: とても美味しかったです。 とても (totemo) = very · おいしかった (oishikatta) = was delicious. As you leave, add ごちそうさまでした (gochisōsama deshita)", "totemo oishikatta desu", "It was delicious.", "toh-teh-moh oh-ee-shee-kaht-tah dess"],
+      ["さいこうでした。", "Kanji form: 最高でした。 For a visit, a stay, a day", "saikō deshita", "It was fantastic.", "sye-koh desh-tah"]
     ]},
     { title: "Survival: train and station", short: "Train", jp: "駅", src: "survival", items: [
       ["〜まで、いちまいください。", "Kanji form: 〜まで、一枚ください。 Example: きょうとまで、にまいください (Kyōto made, nimai kudasai). Two tickets to Kyoto.", "~ made, ichimai kudasai", "One ticket to ~, please.", "… mah-deh, ee-chee-my koo-dah-sye"],
@@ -192,6 +207,14 @@ window.NOTES = {
       ["カードはつかえますか。", "Kanji form: カードは使えますか。", "kādo wa tsukaemasu ka?", "Do you take cards?", "kah-doh wah tsoo-kah-eh-mahss kah?"],
       ["ふくろはいりません。", "Kanji form: 袋はいりません。", "fukuro wa irimasen", "I don’t need a bag.", "foo-koo-roh wah ee-ree-mah-sen"],
       ["めんぜいできますか。", "Kanji form: 免税できますか。 Bring your passport", "menzei dekimasu ka?", "Can I buy tax-free?", "men-zay deh-kee-mahss kah?"]
+    ]},
+    { title: "Survival: sending your luggage", short: "Luggage", jp: "宅急便", src: "survival", items: [
+      ["たっきゅうびんおねがいします。", "Kanji form: 宅急便お願いします。 たっきゅうびん (takkyūbin) = luggage delivery service", "takkyūbin onegai shimasu", "I’d like to send this by takkyūbin, please.", "tahk-kyoo-been oh-neh-guy shee-mahss"],
+      ["にもつのおくりじょうをください。", "Kanji form: 荷物の送り状をください。 にもつ (nimotsu) = luggage · おくりじょう (okurijō) = shipping slip", "nimotsu no okurijō o kudasai", "A shipping slip, please.", "nee-moh-tsoo noh oh-koo-ree-joh oh koo-dah-sye"],
+      ["はいたつにはなんにちかかりますか。", "Kanji form: 配達には何日かかりますか。 はいたつ (haitatsu) = delivery · なんにち (nannichi) = how many days", "haitatsu ni wa nannichi kakarimasu ka?", "How many days will delivery take?", "hye-tah-tsoo nee wah nahn-nee-chee kah-kah-ree-mahss kah?"],
+      ["いちにち", "Kanji: 一日. A possible answer", "ichi nichi", "One day.", "ee-chee nee-chee"],
+      ["ふつか", "Kanji: 二日. A possible answer", "futsuka", "Two days.", "foo-tsoo-kah"],
+      ["みっか", "Kanji: 三日. A possible answer", "mikka", "Three days.", "meek-kah"]
     ]},
     { title: "Survival: when you need help", short: "Help", jp: "困ったとき", src: "survival", items: [
       ["もういちどおねがいします。", "Kanji form: もう一度お願いします。", "mō ichido onegai shimasu", "Once more, please.", "moh ee-chee-doh oh-neh-guy shee-mahss"],
@@ -234,6 +257,20 @@ window.NOTES = {
       ["はっせん", "Irregular", "hassen", "8,000", "hahs-sen"],
       ["いちまん", "Kanji: 一万. Japanese counts in blocks of 10,000 (man), not 1,000", "ichi man", "10,000", "ee-chee mahn"],
       ["えん", "Kanji: 円. Written ¥", "en", "Yen.", "en"]
+    ]},
+    { title: "Numbers: counting things", short: "Things", jp: "〜つ", src: "numbers", items: [
+      ["ひとつ", "Kanji: 一つ. For objects and dishes", "hitotsu", "One (thing).", "hee-toh-tsoo"],
+      ["ふたつ", "Kanji: 二つ", "futatsu", "Two (things).", "foo-tah-tsoo"],
+      ["みっつ", "Kanji: 三つ", "mittsu", "Three (things).", "meet-tsoo"],
+      ["よっつ", "Kanji: 四つ", "yottsu", "Four (things).", "yoht-tsoo"],
+      ["いつつ", "Kanji: 五つ", "itsutsu", "Five (things).", "ee-tsoo-tsoo"]
+    ]},
+    { title: "Numbers: counting people", short: "People", jp: "〜人", src: "numbers", items: [
+      ["ひとり", "Kanji: 一人. Irregular", "hitori", "One person.", "hee-toh-ree"],
+      ["ふたり", "Kanji: 二人. Irregular", "futari", "Two people.", "foo-tah-ree"],
+      ["さんにん", "Kanji: 三人. From three on: number + にん (nin)", "san nin", "Three people.", "sahn neen"],
+      ["よにん", "Kanji: 四人. よ (yo), not よん (yon)", "yo nin", "Four people.", "yoh neen"],
+      ["ごにん", "Kanji: 五人", "go nin", "Five people.", "goh neen"]
     ]},
     { title: "Bonus: eating and drinking", short: "Eating & drinking", jp: "食事", src: "bonus", items: [
       ["ランチをたべます。", "Kanji: ランチを食べます。 ランチ (ranchi) is katakana, from “lunch”. Same as ひるごはん (hirugohan)", "ranchi o tabemasu", "I’ll have lunch.", "rahn-chee oh tah-beh-mahss"],
