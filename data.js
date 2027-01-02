@@ -188,7 +188,11 @@ window.NOTES = {
     { title: "Survival: train and station", short: "Train", jp: "駅", src: "survival", items: [
       ["〜まで、いちまいください。", "Kanji form: 〜まで、一枚ください。 Example: きょうとまで、にまいください (Kyōto made, nimai kudasai). Two tickets to Kyoto.", "~ made, ichimai kudasai", "One ticket to ~, please.", "… mah-deh, ee-chee-my koo-dah-sye"],
       ["このでんしゃは〜にいきますか。", "Kanji form: この電車は〜に行きますか。", "kono densha wa ~ ni ikimasu ka?", "Does this train go to ~?", "koh-noh den-shah wah … nee ee-kee-mahss kah?"],
+      ["なごやゆきです。", "Kanji form: 名古屋行きです。 Place + ゆき (yuki, 行き) = bound for. On signs and boards: 名古屋行", "Nagoya yuki desu", "It’s the one for Nagoya.", "nah-goh-yah yoo-kee dess"],
+      ["なごやゆきはどこですか。", "Kanji form: 名古屋行きはどこですか。 Change the place: たかやまゆき (Takayama yuki) = the one for Takayama", "Nagoya yuki wa doko desu ka?", "Where is the train for Nagoya?", "nah-goh-yah yoo-kee wah doh-koh dess kah?"],
+      ["なごやゆきはなんばんせんですか。", "Kanji form: 名古屋行きは何番線ですか。 なんばんせん (nanbansen) = which platform", "Nagoya yuki wa nanbansen desu ka?", "Which platform is the train for Nagoya?", "nah-goh-yah yoo-kee wah nahn-bahn-sen dess kah?"],
       ["なんばんせんですか。", "Kanji form: 何番線ですか。", "nanbansen desu ka?", "Which platform?", "nahn-bahn-sen dess kah?"],
+      ["にばんせん", "Kanji form: 2番線. A possible answer: number + ばんせん (bansen)", "ni bansen", "Platform 2.", "nee bahn-sen"],
       ["のりかえはどこですか。", "Kanji form: 乗り換えはどこですか。", "norikae wa doko desu ka?", "Where do I change trains?", "noh-ree-kah-eh wah doh-koh dess kah?"],
       ["つぎのでんしゃはなんじですか。", "Kanji form: 次の電車は何時ですか。", "tsugi no densha wa nanji desu ka?", "What time is the next train?", "tsoo-gee noh den-shah wah nahn-jee dess kah?"],
       ["していせき", "Kanji form: 指定席", "shiteiseki", "Reserved seat.", "shee-tay-seh-kee"],
